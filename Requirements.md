@@ -2,6 +2,7 @@
 * [Create catkin workspace](http://wiki.ros.org/catkin/Tutorials/create_a_workspace)
 * Install navigation `sudo apt-get install ros-melodic-navigation`
 * Install gmapping `sudo apt-get install ros-melodic-gmapping`
+* Install rtabmap-ros `sudo apt-get install ros-melodic-rtabmap-ros`
 * Install simple4wd
 `cd ~/catkin_ws/src`
 `git clone https://github.com/hoser21/simple4wd.git`
